@@ -1,0 +1,5 @@
+# Streamlit Community Cloud 가 이 파일을 보고 라이브러리를 설치한다.
+# 로컬에서도 같은 파일로 설치해서 "내 PC에서는 되는데 배포하면 안 되는" 일을 막는다.
+streamlit>=1.50,<2
+pandas>=2.2,<3
+altair>=5.4,<6

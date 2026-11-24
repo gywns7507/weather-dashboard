@@ -1,0 +1,5 @@
+# 공개 저장소에 올리지 않을 파일
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
